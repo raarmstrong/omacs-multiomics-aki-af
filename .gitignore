@@ -1,0 +1,51 @@
+# Local settings and credentials
+.env
+.Renviron
+.Rprofile
+renv/
+
+# Outputs (contain patient-level files: never commit)
+results*/
+metaboprep_export*/
+metaboprep_report/
+# Output folders and files written to the current directory when a script runs without OUTPUT_ROOT
+/risk_scores/
+/participant_flow/
+/table_one/
+/surgery_response_*/
+/models_*/
+/final_models/
+/shap_importance/
+/bypass_adjustment/
+/bypass_descriptives/
+/creatinine_leakage/
+/*.csv
+/*.png
+/*.tif
+/*.tiff
+/*.pdf
+nohup.out
+*.log
+
+# R session files (may hold paths, tokens or data)
+.Rhistory
+.Rapp.history
+Rplots.pdf
+.Rproj.user/
+.ipynb_checkpoints/
+
+# Data files
+*.xlsx
+*.xls
+*.tsv
+*.txt.gz
+*.rds
+*.RData
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+
+# Fitted final models (hold training-data quantiles)
+*.joblib

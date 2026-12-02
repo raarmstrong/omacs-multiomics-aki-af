@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below and this repository."
+title: "Analysis code for: Using longitudinal perioperative multiomics to predict acute kidney injury and atrial fibrillation after cardiac surgery"
+version: 1.0.0
+license: MIT
+type: software
+authors:
+  - family-names: Armstrong
+    given-names: Richard A.
+    affiliation: "MRC Integrative Epidemiology Unit, University of Bristol"
+preferred-citation:
+  type: article
+  title: "Using longitudinal perioperative multiomics to predict acute kidney injury and atrial fibrillation after cardiac surgery"
+  authors:
+    - family-names: Armstrong
+      given-names: Richard A.
+    - family-names: Yousefi
+      given-names: Paul
+    - family-names: Gibbison
+      given-names: Ben
+    - family-names: Khandaker
+      given-names: Golam M.
+    - family-names: Gaunt
+      given-names: Tom R.
