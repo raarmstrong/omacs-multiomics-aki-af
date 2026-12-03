@@ -1,5 +1,7 @@
 # Longitudinal perioperative multiomics for AKI and AF after cardiac surgery
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24756638.svg)](https://doi.org/10.5281/zenodo.24756638)
+
 Analysis code for:
 
 > Armstrong RA, Yousefi P, Gibbison B, Khandaker GM, Gaunt TR. *Using longitudinal perioperative multiomics to predict acute kidney injury and atrial fibrillation after cardiac surgery.* [journal, year, DOI to follow]
